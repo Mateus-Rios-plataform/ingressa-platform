@@ -1,0 +1,10 @@
+.git/
+.env
+.env.*
+!.env.example
+uploads/
+.dockerignore
+.gitignore
+Dockerfile
+docker-compose.yml
+**/.DS_Store

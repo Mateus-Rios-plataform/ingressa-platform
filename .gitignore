@@ -1,0 +1,13 @@
+# Segredos: nunca versionar. O .env.example (com placeholders) SIM vai pro repo.
+.env
+.env.local
+.env.*
+!.env.example
+
+# Material bruto de gravacao (pesado)
+*.mov
+*.mp4
+
+# Sistema operacional
+.DS_Store
+**/.DS_Store
